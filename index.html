@@ -1651,18 +1651,62 @@
                 id: 60,
                 type: "short",
                 text: "A box contains 25 marbles:<br>3 blue, 4 red, 8 yellow and 10 green.<br><br>Lemar takes one marble out of the box without looking.<br><br>Which of these events is the least likely?",
-                options: ["taking a blue marble", "taking a red marble", "taking a yellow marble", "taking a green marble", "taking a red or yellow marble"],
+                options: ["The marble is either blue or red", "The marble is yellow", "The marble is not green", "The marble is not blue", "The marble is neither red nor green"],
                 correctAnswer: "A"
             },
             {
                 id: 61,
-                type: "short",
-                text: "Which of these three-dimensional objects has/have exactly 5 faces, 8 edges and 5 vertices?",
-                options: ["square-based pyramid", "triangular prism", "cube", "triangular-based pyramid", "rectangular prism"],
-                correctAnswer: "A"
+                type: "long",
+                stimulus: `
+                    <h3>Mass Balance Weights</h3>
+                    <p>Below is a collection of brass weights:</p>
+                    <div style="text-align: center; font-weight: bold; font-size: 1.1rem; margin: 15px 0; color: #1e293b; line-height: 1.8;">
+                        100 g, 100 g<br>50 g<br>5 g, 5 g, 5 g<br>2 g, 2 g, 2 g<br>1 g, 1 g, 1 g
+                    </div>
+                `,
+                directedQuestion: "What is the total mass of all these weights combined?",
+                options: ["255 g", "268 g", "274 g", "285 g", "300 g"],
+                correctAnswer: "C"
             },
             {
                 id: 62,
+                type: "long",
+                stimulus: `
+                    <h3>3D Geometric Objects</h3>
+                    <p>Here are three 3D objects:</p>
+                    <div class="graphic-container">
+                        <svg viewBox="0 0 300 120" width="100%" style="max-width: 280px; display: block; margin: 0 auto;">
+                            <!-- Object 1: Square Pyramid -->
+                            <polygon points="50,20 15,90 70,100" fill="#f97316" stroke="#1e293b" stroke-width="1.5" />
+                            <polygon points="50,20 70,100 85,80" fill="#ea580c" stroke="#1e293b" stroke-width="1.5" />
+                            <line x1="15" y1="90" x2="30" y2="70" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 3" />
+                            <line x1="85" y1="80" x2="30" y2="70" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 3" />
+                            <line x1="50" y1="20" x2="30" y2="70" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 3" />
+                            <text x="50" y="115" font-size="11" font-weight="bold" text-anchor="middle" fill="#334155">object 1</text>
+
+                            <!-- Object 2: Triangular Pyramid -->
+                            <polygon points="150,25 115,95 175,95" fill="#f97316" stroke="#1e293b" stroke-width="1.5" />
+                            <line x1="150" y1="25" x2="145" y2="75" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 3" />
+                            <line x1="115" y1="95" x2="145" y2="75" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 3" />
+                            <line x1="175" y1="95" x2="145" y2="75" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 3" />
+                            <text x="145" y="115" font-size="11" font-weight="bold" text-anchor="middle" fill="#334155">object 2</text>
+
+                            <!-- Object 3: Skew Pyramid/Prism -->
+                            <polygon points="265,15 220,95 265,100" fill="#ea580c" stroke="#1e293b" stroke-width="1.5" />
+                            <polygon points="265,15 265,100 280,25" fill="#f97316" stroke="#1e293b" stroke-width="1.5" />
+                            <line x1="220" y1="95" x2="235" y2="80" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 3" />
+                            <line x1="280" y1="25" x2="235" y2="80" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 3" />
+                            <line x1="265" y1="100" x2="235" y2="80" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 3" />
+                            <text x="250" y="115" font-size="11" font-weight="bold" text-anchor="middle" fill="#334155">object 3</text>
+                        </svg>
+                    </div>
+                `,
+                directedQuestion: "Which of these three-dimensional objects has/have exactly 5 faces, 8 edges and 5 vertices?",
+                options: ["object 1 only", "object 2 only", "object 3 only", "objects 1 and 2 only", "objects 1 and 3 only"],
+                correctAnswer: "A"
+            },
+            {
+                id: 63,
                 type: "long",
                 stimulus: `
                     <h3>3-Digit Number Counters</h3>
@@ -1679,7 +1723,7 @@
                 correctAnswer: "D"
             },
             {
-                id: 63,
+                id: 64,
                 type: "long",
                 stimulus: `
                     <h3>Triangle Grid Symmetry</h3>
@@ -1720,21 +1764,21 @@
                 correctAnswer: "B"
             },
             {
-                id: 64,
+                id: 65,
                 type: "short",
                 text: "Three years ago, the total of Sunil’s and Helen’s ages was 27.<br><br>In five years from now, what will be the total of their ages?",
                 options: ["31", "35", "38", "40", "43"],
                 correctAnswer: "E"
             },
             {
-                id: 65,
+                id: 66,
                 type: "short",
                 text: "Dave is 7 years younger than Sam.<br><br>Sam is 5 years older than Lisa.<br><br>Fred is 13 years older than Dave.<br><br>Fred is older than Lisa.<br><br>How many years older is Fred than Lisa?",
                 options: ["6", "8", "10", "11", "15"],
                 correctAnswer: "D"
             },
             {
-                id: 66,
+                id: 67,
                 type: "long",
                 stimulus: `
                     <h3>Grid Total Line Length</h3>
@@ -1749,7 +1793,6 @@
                             <line x1="20" y1="100" x2="180" y2="100" stroke="#1e293b" stroke-width="1.5" />
                             <line x1="20" y1="140" x2="180" y2="140" stroke="#1e293b" stroke-width="1.5" />
                             
-                            <!-- Dimension arrows -->
                             <line x1="20" y1="192" x2="180" y2="192" stroke="#475569" stroke-width="1.5" />
                             <text x="100" y="190" font-size="11" font-weight="bold" text-anchor="middle" fill="#334155">3 m</text>
                             <line x1="192" y1="20" x2="192" y2="180" stroke="#475569" stroke-width="1.5" />
@@ -1762,7 +1805,7 @@
                 correctAnswer: "E"
             },
             {
-                id: 67,
+                id: 68,
                 type: "long",
                 stimulus: `
                     <h3>Symbol Equation Grid</h3>
@@ -1795,32 +1838,90 @@
                     </div>
                 `,
                 directedQuestion: "What number belongs in the empty box?",
-                options: ["14", "24", "48", "50", "100"],
+                options: ["24", "42", "48", "50", "100"],
                 correctAnswer: "C"
             },
             {
-                id: 68,
-                type: "short",
-                text: "Two parcels are weighed on different scales.<br>One scale is labelled in grams and the other in kilograms.<br><br>Parcel A weighs 0.65 kg.<br>Parcel B weighs 190 g.<br><br>What is the difference in mass between the two parcels?",
-                options: ["50 g", "60 g", "150 g", "460 g", "725 g"],
-                correctAnswer: "D"
+                id: 69,
+                type: "long",
+                stimulus: `
+                    <h3>Rearranging Unit Cubes into Prisms</h3>
+                    <p>A rectangular block is made of 12 unit cubes as shown:</p>
+                    <div class="graphic-container">
+                        <svg viewBox="0 0 320 120" width="100%" style="max-width: 300px; display: block; margin: 0 auto;">
+                            <!-- Prism 1: 1x1x12 -->
+                            <rect x="10" y="45" width="80" height="15" fill="#16a34a" stroke="#1e293b" stroke-width="1" />
+                            <text x="50" y="80" font-size="11" font-weight="bold" text-anchor="middle">prism 1</text>
+
+                            <!-- Prism 2: 1x2x6 -->
+                            <rect x="110" y="40" width="60" height="25" fill="#16a34a" stroke="#1e293b" stroke-width="1" />
+                            <text x="140" y="80" font-size="11" font-weight="bold" text-anchor="middle">prism 2</text>
+
+                            <!-- Prism 3: 2x2x3 -->
+                            <rect x="200" y="25" width="40" height="50" fill="#16a34a" stroke="#1e293b" stroke-width="1" />
+                            <text x="220" y="95" font-size="11" font-weight="bold" text-anchor="middle">prism 3</text>
+                        </svg>
+                    </div>
+                `,
+                directedQuestion: "Which of these rectangular prisms can be made by rearranging all 12 unit cubes without any leftovers?",
+                options: ["prism 1 only", "prism 3 only", "prisms 1 and 2 only", "prisms 1 and 3 only", "prisms 1, 2 and 3"],
+                correctAnswer: "E"
             },
             {
-                id: 69,
+                id: 70,
                 type: "short",
                 text: "A factory makes 3 cars every 8 hours.<br><br>If the factory runs all day and all night, Monday to Sunday, how many cars does it make in a whole week?",
                 options: ["24", "56", "63", "168", "504"],
                 correctAnswer: "C"
             },
             {
-                id: 70,
+                id: 71,
                 type: "short",
                 text: "My pet lizard is 23 centimetres long.<br><br>My pet cat is twice as long as my lizard.<br><br>My pet dog is 35 centimetres longer than my cat.<br><br>My pet stick insect is 60 millimetres long.<br><br>How much longer is my dog than my stick insect?",
                 options: ["21 cm", "40 cm", "52 cm", "65 cm", "75 cm"],
                 correctAnswer: "E"
             },
             {
-                id: 71,
+                id: 72,
+                type: "long",
+                stimulus: `
+                    <h3>Dot Grid Shaded Shapes</h3>
+                    <p>He connects the dots on a 4x4 dot grid to make shapes inside the squares:</p>
+                    <div class="graphic-container">
+                        <svg viewBox="0 0 340 180" width="100%" style="max-width: 320px; display: block; margin: 0 auto;">
+                            <!-- Drawing A (1/4 shaded vertical bar) -->
+                            <rect x="10" y="10" width="50" height="50" fill="none" stroke="#1e293b" stroke-width="1.5" />
+                            <rect x="47.5" y="10" width="12.5" height="50" fill="#64748b" />
+                            <text x="35" y="75" font-size="11" font-weight="bold" text-anchor="middle">drawing A</text>
+
+                            <!-- Drawing B -->
+                            <rect x="80" y="10" width="50" height="50" fill="none" stroke="#1e293b" stroke-width="1.5" />
+                            <polygon points="105,10 130,10 130,35" fill="#64748b" />
+                            <text x="105" y="75" font-size="11" font-weight="bold" text-anchor="middle">drawing B</text>
+
+                            <!-- Drawing C -->
+                            <rect x="150" y="10" width="50" height="50" fill="none" stroke="#1e293b" stroke-width="1.5" />
+                            <rect x="162.5" y="10" width="12.5" height="50" fill="#64748b" />
+                            <text x="175" y="75" font-size="11" font-weight="bold" text-anchor="middle">drawing C</text>
+
+                            <!-- Drawing D -->
+                            <rect x="220" y="10" width="50" height="50" fill="none" stroke="#1e293b" stroke-width="1.5" />
+                            <polygon points="220,35 245,20 245,60 220,60" fill="#64748b" />
+                            <text x="245" y="75" font-size="11" font-weight="bold" text-anchor="middle">drawing D</text>
+
+                            <!-- Drawing E -->
+                            <rect x="280" y="10" width="50" height="50" fill="none" stroke="#1e293b" stroke-width="1.5" />
+                            <rect x="280" y="10" width="20" height="20" fill="#64748b" />
+                            <text x="305" y="75" font-size="11" font-weight="bold" text-anchor="middle">drawing E</text>
+                        </svg>
+                    </div>
+                `,
+                directedQuestion: "Which of the drawings has exactly 1/4 of its total area shaded?",
+                options: ["drawing A", "drawing B", "drawing C", "drawing D", "drawing E"],
+                correctAnswer: "A"
+            },
+            {
+                id: 73,
                 type: "long",
                 stimulus: `
                     <h3>Jannali's Hexagon Spinner</h3>
@@ -1864,20 +1965,50 @@
                 correctAnswer: "E"
             },
             {
-                id: 72,
+                id: 74,
                 type: "short",
                 text: "There are four cardboard boxes: P, Q, R and S.<br><br>Box P is 3 kg heavier than box Q.<br>Box Q is 5 kg lighter than box R.<br>Box S is 4 kg lighter than box R.<br><br>What is the difference in weight between the heaviest box and the lightest box?",
                 options: ["5 kg", "7 kg", "8 kg", "9 kg", "12 kg"],
                 correctAnswer: "A"
             },
             {
-                id: 73,
+                id: 75,
+                type: "long",
+                stimulus: `
+                    <h3>Jake's Thriving Numbers</h3>
+                    <p>Jake decides to call a number ‘thriving’ if it has the same remainder when it is divided by 3 as when it is divided by 5.</p>
+                    <p>He has three number cards:</p>
+                    <div style="display: flex; gap: 15px; justify-content: center; margin: 15px 0;">
+                        <div style="width: 45px; height: 65px; border: 2px solid #333; border-radius: 6px; background: #fffbeb; display: flex; align-items: center; justify-content: center; font-size: 1.4rem; font-weight: bold;">8</div>
+                        <div style="width: 45px; height: 65px; border: 2px solid #333; border-radius: 6px; background: #fffbeb; display: flex; align-items: center; justify-content: center; font-size: 1.4rem; font-weight: bold;">11</div>
+                        <div style="width: 45px; height: 65px; border: 2px solid #333; border-radius: 6px; background: #fffbeb; display: flex; align-items: center; justify-content: center; font-size: 1.4rem; font-weight: bold;">17</div>
+                    </div>
+                `,
+                directedQuestion: "Which of these numbers would Jake call ‘thriving’?",
+                options: ["none of them", "8 only", "11 only", "17 only", "8, 11 and 17"],
+                correctAnswer: "D"
+            },
+            {
+                id: 76,
                 type: "short",
-                text: "Jake decides to call a number ‘thriving’ if it has the same remainder when it is divided by 3 as when it is divided by 5.<br><br>Which of these numbers would Jake call ‘thriving’?",
-                options: ["8", "11", "16", "17", "22"],
-                correctAnswer: "C"
+                text: "A square field has a perimeter of 40 metres.<br><br>If each side of the square field is lengthened by 2 metres, what will be the new perimeter of the field?",
+                options: ["42 m", "44 m", "46 m", "48 m", "52 m"],
+                correctAnswer: "D"
+            },
+            {
+                id: 77,
+                type: "short",
+                text: "A train leaves Central Station at 8:45 am and arrives at Newcastle at 11:15 am.<br><br>How long did the train journey take?",
+                options: ["2 hours 15 minutes", "2 hours 30 minutes", "2 hours 45 minutes", "3 hours 15 minutes", "3 hours 30 minutes"],
+                correctAnswer: "B"
+            },
+            {
+                id: 78,
+                type: "short",
+                text: "Which of the following numbers is both a multiple of 4 and a factor of 48?",
+                options: ["6", "12", "18", "20", "32"],
+                correctAnswer: "B"
             }
-
            
 
 
